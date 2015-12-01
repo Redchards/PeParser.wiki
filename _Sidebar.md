@@ -1,1 +1,2 @@
-Documentation
+-[Introduction](https://github.com/Redchards/PeParser/wiki/Introduction)
+-[Installation](https://github.com/Redchards/PeParser/wiki/Installation)
