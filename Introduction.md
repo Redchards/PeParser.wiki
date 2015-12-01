@@ -1,7 +1,7 @@
 ##Description
 The PeParser library is a collection of parsers used to extract information from PE/COFF files, which means "Portable Executable", the windows executable format, and "Common Object File Format", and other widely spread format. It aims to provide a simple interface on these files, and correctness of the retrieved information. 
 
-###Disclaimer
+####Disclaimer
 Keep in mind that what this library do is only reading bytes from the file. If one or more of these bytes are not correct, we would get a seemingly wrong result, when this is just the file which was badly encoded.
 Honorable mentions :
 System flag seems to be obsolete
