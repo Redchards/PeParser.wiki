@@ -8,4 +8,9 @@ To build the library itself, opening the PeParser.sln solution file and building
 - the easy way involves using the template contained in the "template" folder. This way, you will directly have a correctly set project with any binding required, and a little example code. However, if you like doing things yourself you can take the hard way.
 - the hard way involves doing all the configuration yourself. Useful if you want more controle over your what happen during the build. If you're not accustomed to linking libraries and doing configuration, I invite you to check [our configuration guide](#).
 
-Right after this, you should have a fully functional workspace.
+##Your first application
+
+Right after this, you should have a fully functional workspace. It's time to do something with the code, so let extract some data !
+FIrst of all, open your previously created project inside visual studio, either by double clikcing on the solution file, or by opening it from the visual studio context menu. From here, you should have a file called after the name of your project in your "src" directory. Open it. If you did the easy way, you should already have a little code already typed in. Delete it, and do :
+
+    
