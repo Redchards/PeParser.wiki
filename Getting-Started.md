@@ -1,0 +1,11 @@
+##Prerequisites
+
+Before doing anything, you need to grab the Visual Studio 2015 update 1 compiler or better. No other library is required.
+
+##Setup
+
+To build the library itself, opening the PeParser.sln solution file and building as usual should do the trick. But you more likely want to configure a project to be able to work on the library directly. In this case, you have multiple solutions :
+- the easy way involves using the template contained in the "template" folder. This way, you will directly have a correctly set project with any binding required, and a little example code. However, if you like doing things yourself you can take the hard way.
+- the hard way involves doing all the configuration yourself. Useful if you want more controle over your what happen during the build. If you're not accustomed to linking libraries and doing configuration, I invite you to check [our configuration guide](#).
+
+Right after this, you should have a fully functional workspace.
