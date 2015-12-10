@@ -11,7 +11,7 @@ To build the library itself, opening the PeParser.sln solution file and building
 ##Your first application
 
 Right after this, you should have a fully functional workspace. It's time to do something with the code, so let extract some data !
-FIrst of all, open your previously created project inside visual studio, either by double clikcing on the solution file, or by opening it from the visual studio context menu. From here, you should have a file called after the name of your project in your "src" directory. Open it. If you did the easy way, you should already have a little code already typed in. Delete it, and write :
+First of all, open your previously created project inside visual studio, either by double clicking on the solution file, or by opening it from the visual studio context menu. From here, you should have a file called after the name of your project in your "src" directory. Open it. If you did the easy way, you should already have a little code already typed in. Delete it, and write :
 
 ``` C++
 
