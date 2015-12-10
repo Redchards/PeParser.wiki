@@ -11,6 +11,7 @@ To build the library itself, opening the PeParser.sln solution file and building
     - Create the project inside the ```PeParser``` directory.
     - Once the project is created, right click on the solution, and choose "Add->Existing project". Choose the "PeParser" project.
     - Finaly, right click on the solution and select "Properties" (last option), select "Project dependencies", the name of your project, and tick the "PeParser" box. (optional)
+
 Alternatively, you can also use the "ExampleProject", which is already well configured. Also, if you like doing things yourself you can take the hard way.
 - the hard way involves doing all the configuration yourself. Useful if you want more controle over your what happen during the build. If you're not accustomed to linking libraries and doing configuration, I invite you to check [our configuration guide](#).
 
