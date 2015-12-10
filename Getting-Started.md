@@ -11,6 +11,23 @@ To build the library itself, opening the PeParser.sln solution file and building
 ##Your first application
 
 Right after this, you should have a fully functional workspace. It's time to do something with the code, so let extract some data !
-FIrst of all, open your previously created project inside visual studio, either by double clikcing on the solution file, or by opening it from the visual studio context menu. From here, you should have a file called after the name of your project in your "src" directory. Open it. If you did the easy way, you should already have a little code already typed in. Delete it, and do :
+FIrst of all, open your previously created project inside visual studio, either by double clikcing on the solution file, or by opening it from the visual studio context menu. From here, you should have a file called after the name of your project in your "src" directory. Open it. If you did the easy way, you should already have a little code already typed in. Delete it, and write :
 
-    
+``` C++
+
+#include <PeHeaderParser.h>
+
+int main()
+{
+    PEHeaderParser myParser(#); // Replace the # with a string containing the path to your file.
+    system("pause"); // Dirty hack make the window not closing right after the program.
+    return 0;
+}
+
+```
+
+Fine, now build it and run it. If your file name is correct, the program should do nothing. The other way, it should generate an exception. Let not make this exception go unhandled :
+
+``` C++
+
+```
