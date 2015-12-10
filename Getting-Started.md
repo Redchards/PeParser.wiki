@@ -5,7 +5,7 @@ Before doing anything, you need to grab the Visual Studio 2015 update 1 compiler
 ##Setup
 
 To build the library itself, opening the PeParser.sln solution file and building as usual should do the trick. But you more likely want to configure a project to be able to work on the library directly. In this case, you have multiple solutions :
-- the easy way involves using the template contained in the ```template``` folder. This way, you will directly have a correctly set project with all the configuration done.
+    - the easy way involves using the template contained in the ```template``` folder. This way, you will directly have a correctly set project with all the configuration done.
 - Put the file contained in the ```template``` folder inside ```My Documents\Visual Studio 2015\Templates\ProjectTemplates```.
 - Then, open visual studio, go to "New->Project", choose visual C++, and click "PeParserProjectTemplate".
 - Create the project inside the ```PeParser``` directory.
