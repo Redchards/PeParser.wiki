@@ -1,2 +1,2 @@
 - [Introduction](https://github.com/Redchards/PeParser/wiki/Introduction)
-- [Getting Started](https://github.com/Redchards/PeParser/wiki/Getting_Started)
+- [Getting Started](https://github.com/Redchards/PeParser/wiki/Getting-Started)
